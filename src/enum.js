@@ -487,6 +487,7 @@ export let EVENT = {
   MESSAGE_CLEAN: 'message_clean',
   MESSAGE_CLEAN_SOMEONE: 'message_clean_someone',
   MESSAGE_REACTION_CHANGED: 'message_reaction_changed',
+  MESSAGE_LIST_UPDATED: 'message_list_updated',
   
   TAG_CREATED: 'tag_created',
   TAG_ADDED: 'tag_added',
@@ -660,6 +661,7 @@ export let MESSAGE_TYPE = {
   MERGE: 'jg:merge',
   RECALL: 'jg:recall',
   RECALL_INFO: 'jg:recallinfo',
+  RECALL_CUSTOM: 'jg:recallcustom',
   READ_MSG: 'jg:readntf',
   READ_GROUP_MSG: 'jg:grpreadntf',
   MODIFY: 'jg:modify',

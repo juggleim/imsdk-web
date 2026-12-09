@@ -58,7 +58,10 @@ export default function(io, emitter, logger){
     // if(utils.isEqual(message.name, MESSAGE_TYPE.COMMAND_RTC_1V1_FINISHED)){
     //   return emitter.emit(EVENT.RTC_FINISHED_1V1_EVENT, message);
     // }
-
+    if(utils.isEqual(message.name, MESSAGE_TYPE.RECALL_CUSTOM)){
+      let { conversationType, conversationId } = message;
+      return emitter.emit(EVENT.MESSAGE_LIST_UPDATED, { conversationType, conversationId });
+    }
     // 收到 非聊天室消息和状态消息 一定要更新会话列表
     if(!message.isStatus){
       io.emit(SIGNAL_NAME.CMD_CONVERSATION_CHANGED, utils.clone(message));

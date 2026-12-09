@@ -1,2 +1,2 @@
 
-export let VERSION = '1.9.17';
+export let VERSION = '1.9.18';
